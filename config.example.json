@@ -1,0 +1,39 @@
+{
+  "wechat_id": "YOUR_WECHAT_ID",
+  "product_url": "https://www.yunagent.top/mh",
+  "product_name": "梦幻AI打书助手",
+  "product_tagline": "AI帮你分析打书概率，打错一本书亏几千块，用AI先算一算",
+  "platforms": {
+    "xianyu": {
+      "base_url": "https://www.goofish.com",
+      "cookie_file": "session/xianyu_cookies.json",
+      "daily_post_limit": 5,
+      "daily_reply_limit": 30,
+      "post_interval_minutes": 120
+    },
+    "xiaohongshu": {
+      "base_url": "https://www.xiaohongshu.com",
+      "login_url": "https://www.xiaohongshu.com",
+      "cookie_file": "session/xhs_cookies.json",
+      "daily_post_limit": 3,
+      "daily_reply_limit": 20,
+      "post_interval_minutes": 180
+    }
+  },
+  "api_mode": {
+    "enabled": true,
+    "default": "auto",
+    "comment": "auto=API优先浏览器兜底, api=仅API, browser=仅浏览器(原模式)"
+  },
+  "anti_detection": {
+    "min_action_delay_ms": 3000,
+    "max_action_delay_ms": 8000,
+    "typing_delay_min_ms": 50,
+    "typing_delay_max_ms": 200,
+    "viewport_width_min": 1280,
+    "viewport_width_max": 1920,
+    "viewport_height_min": 800,
+    "viewport_height_max": 1080,
+    "headless": false
+  }
+}

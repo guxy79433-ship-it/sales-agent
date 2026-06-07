@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+bridge/.venv/
+bridge/repos/
+
+# 本地配置与会话（含 Cookie、微信号等敏感信息）
+config.json
+session/
+logs/
+
+# 运行时草稿
+drafts/
+
+# 系统与 IDE
+.DS_Store
+.claude/settings.local.json
+
+# 浏览器缓存
+*.pid

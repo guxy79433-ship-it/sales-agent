@@ -1,0 +1,15 @@
+{
+  "name": "sales-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered sales agent for Xianyu & Xiaohongshu customer acquisition",
+  "scripts": {
+    "login": "node actions/login.js",
+    "post": "node actions/post.js",
+    "check": "node actions/check.js",
+    "reply": "node actions/reply.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
